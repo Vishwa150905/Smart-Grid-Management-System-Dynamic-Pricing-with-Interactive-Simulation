@@ -1,0 +1,12 @@
+# ===============================
+# SGMS Dynamic Pricing Dashboard
+# ===============================
+# Install these dependencies before running the notebook or dashboard
+
+jupyter
+jupyter-dash
+plotly
+pandas
+numpy
+dash
+dash-bootstrap-components
